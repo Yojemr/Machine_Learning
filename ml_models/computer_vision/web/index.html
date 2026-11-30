@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detecta y cuenta rostros en una foto o en la cámara en vivo. La detección se ejecuta en tu dispositivo.">
+    <meta name="theme-color" content="#f5f5ee">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <title>Detector de rostros | Machine Learning</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <span class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Machine Learning</span>
+        <span class="header-label">Visión artificial</span>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <div class="intro">
+        <h1>Detector de rostros</h1>
+        <p>Analiza una foto o mira cómo se detectan los rostros en tu cámara en tiempo real.</p>
+      </div>
+
+      <div class="layout">
+        <section class="viewer" aria-label="Vista previa">
+          <div class="viewer-bar">
+            <span>Vista previa</span>
+            <div class="viewer-indicators">
+              <span id="mobile-count" class="mobile-count" aria-hidden="true" hidden></span>
+              <span class="viewer-state" id="viewer-state"><i aria-hidden="true"></i> En espera</span>
+            </div>
+          </div>
+          <div class="stage">
+            <div class="placeholder" id="placeholder">
+              <span class="focus-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></span>
+              <p id="placeholder-text">Tu imagen aparecerá aquí</p>
+            </div>
+            <div id="preview" class="preview" hidden>
+              <img id="photo" alt="Imagen seleccionada" hidden>
+              <video id="video" autoplay muted playsinline aria-label="Video de la cámara" hidden></video>
+              <canvas id="overlay" aria-hidden="true"></canvas>
+            </div>
+          </div>
+        </section>
+
+        <aside class="controls" aria-label="Controles de detección">
+          <section class="control-panel">
+            <h2>Origen de la imagen</h2>
+            <div class="mode-switch" role="group" aria-label="Modo de detección">
+              <button type="button" id="photo-mode" aria-pressed="true" aria-controls="photo-panel">Foto</button>
+              <button type="button" id="video-mode" aria-pressed="false" aria-controls="video-panel">Cámara en vivo</button>
+            </div>
+
+            <div id="photo-panel" class="input-panel">
+              <input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+              <button type="button" id="choose-file" class="primary">Elegir imagen</button>
+              <p class="hint">JPG, PNG o WebP · hasta 15 MB</p>
+            </div>
+            <div id="video-panel" class="input-panel" hidden>
+              <button type="button" id="camera" class="primary">Iniciar cámara</button>
+              <p class="hint">Permite el acceso a la cámara cuando el navegador lo solicite.</p>
+            </div>
+            <p id="status" class="status" role="status"></p>
+          </section>
+
+          <section class="result-panel" aria-labelledby="result-label">
+            <div>
+              <h2 id="result-label">Rostros detectados</h2>
+              <p id="result-detail">Pendiente de analizar</p>
+            </div>
+            <span class="count" id="count">—</span>
+          </section>
+
+          <p class="privacy">Las fotos y el video se procesan en tu dispositivo.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer"><span>Laboratorio de Machine Learning</span><span>Detección con MediaPipe</span></footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

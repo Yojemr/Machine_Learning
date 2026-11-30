@@ -25,9 +25,9 @@ Si configuras una comprobación de salud en Railway, usa `/health`.
 
 | Ruta | Resultado |
 | --- | --- |
-| `/` | Formulario de estimación en Django. |
-| `/docs` | Swagger con `GET /modelo` y `POST /predecir`. |
-| `/health` | Estado HTTP 200 tras cargar ambas aplicaciones. |
+| [/](https://machinelearning.up.railway.app/) | Formulario de estimación en Django. |
+| [/docs](https://machinelearning.up.railway.app/docs) | Swagger con `GET /modelo` y `POST /predecir`. |
+| [/health](https://machinelearning.up.railway.app/health) | Estado HTTP 200 tras cargar ambas aplicaciones. |
 
 Ingresa **100 m²** en el formulario y compara el resultado con `POST /predecir` en Swagger usando `{"superficie": 100}`. Ambos deben mostrar **1.408.555.555,56 COP**.
 

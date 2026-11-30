@@ -2,6 +2,11 @@
 
 Estimador académico del precio de vivienda en pesos colombianos (COP). Usa la superficie en m² como única variable y se entrenó con ejemplos de **70 a 150 m²**, el rango que acepta el formulario.
 
+## Demostración en Railway
+
+- [Abrir el formulario del estimador](https://machinelearning.up.railway.app/)
+- [Probar la API en Swagger](https://machinelearning.up.railway.app/docs)
+
 | Componente | Función |
 | --- | --- |
 | [Backend](backend/) | FastAPI carga el modelo guardado y expone las operaciones en Swagger. |

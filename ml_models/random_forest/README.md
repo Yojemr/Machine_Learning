@@ -2,6 +2,10 @@
 
 Este ejercicio académico usa un bosque aleatorio para clasificar casos simulados. El dataset contiene **5.000 registros sintéticos**, **34 variables** y cinco clases: infarto, neumonía, gripe, ansiedad y gastroenteritis. Las predicciones ilustran el aprendizaje supervisado. El modelo carece de validación clínica y sus salidas se usan solo con fines educativos.
 
+## Demostración en Streamlit
+
+[Probar el clasificador con casos simulados](https://machinelearning-randomforest.streamlit.app/)
+
 ## Archivos
 
 | Archivo | Función |
@@ -31,3 +35,14 @@ Estos comandos regeneran el CSV y el modelo en sus rutas dentro de `random_fores
 .\.venv\Scripts\python.exe .\ml_models\random_forest\1.Crear_dataset.py
 .\.venv\Scripts\python.exe .\ml_models\random_forest\2.Entrenar_modelo.py
 ```
+
+## Desplegar en Streamlit Community Cloud
+
+| Ajuste | Valor |
+| --- | --- |
+| Repositorio | `Yojemr/Machine_Learning` |
+| Rama | `main` |
+| Archivo principal | `ml_models/random_forest/3.Predecir_enfermedad.py` |
+| Versión de Python | `3.14` |
+
+Las dependencias están en [requirements.txt](requirements.txt), junto al archivo principal. [Guía de despliegue de Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
